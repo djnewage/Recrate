@@ -308,6 +308,9 @@ export default function CleansePage() {
               <div className="mb-6">
                 <span className="text-4xl font-bold text-white">$9.99</span>
                 <span className="text-gray-500 text-sm ml-1">/ month</span>
+                <p className="text-sm text-gray-400 mt-2">
+                  or $99 / year <span className="text-cyan-400">(2 months free)</span>
+                </p>
               </div>
               <ul className="space-y-3 mb-8">
                 {['Unlimited exports', 'All features included', 'Priority support'].map((item) => (
